@@ -9,9 +9,7 @@ Writing macros and formatted prototype lists to be used with `dlopen()` and `dls
 So in the end I wrote my own small macro tool.
 
 
-# Guide
-
-## Example
+# Example
 
 Let's start with an example using the cross-platform library SDL:
 
